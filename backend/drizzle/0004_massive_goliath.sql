@@ -1,0 +1,1 @@
+ALTER TABLE "exams" ADD COLUMN "access_password" varchar(64);
